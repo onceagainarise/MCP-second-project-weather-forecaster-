@@ -1,0 +1,16 @@
+[project]
+name = "secondproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.13.0",
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "httpx>=0.25.0",
+    "python-multipart>=0.0.6",
+    "mcp-use>=1.3.9",
+    "langchain-groq>=0.3.7",
+    "nest-asyncio>=1.6.0",
+]

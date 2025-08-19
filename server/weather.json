@@ -1,0 +1,15 @@
+{
+  "mcpServers":{
+      "weather": {
+    "command": "uv",
+    "args": [
+      "run",
+      "--with",
+      "mcp[cli]",
+      "mcp",
+      "run",
+      "C:\\THIS IS THE PROJECT FILE\\mcpbased projects\\secondproject\\server\\weather.py"
+    ]
+  }
+}
+}

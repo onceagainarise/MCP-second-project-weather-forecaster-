@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "weather-server": {
+      "command": "python",
+      "args": ["main.py"],
+      "cwd": ".",
+      "env": {
+        "PYTHONPATH": "."
+      }
+    }
+  }
+}
